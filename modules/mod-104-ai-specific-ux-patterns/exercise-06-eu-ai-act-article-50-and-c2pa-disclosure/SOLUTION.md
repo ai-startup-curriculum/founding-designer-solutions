@@ -18,7 +18,7 @@ This solution produces:
 
 Standards ties: NIST AI RMF GOVERN 1.1 (documentation), MAP 1.1 (intended purpose and context — disclosure is the user-facing face of intended purpose), MEASURE 2.6 (safety), MANAGE 4.1 (post-deployment monitoring — disclosure compliance tracking). OWASP ML Top 10 and MITRE ATLAS inform the integrity-of-provenance risk class (tampered or stripped manifests).
 
-<!-- needs-research: Article 50's effective-date / phased-application schedule is set by the AI Act's transitional provisions; teams should check current applicability per their service and jurisdiction. The design posture below is architected to be compatible with Article 50 regardless of the specific effective-date timing. -->
+Article 50 became applicable on 2 August 2026 under the Act's staged entry-into-force provisions (Article 113), with a limited extended deadline of 2 December 2026 for the Article 50(2) machine-readable marking obligation as it applies to generative AI systems already on the market before 2 August 2026. The design posture below is architected to be compatible with Article 50 as applied.
 
 Worked example scenarios: **Harbor** and a hypothetical **Harbor Compose** image feature; all incidents, metrics, and screenshots are hypothetical and labeled as such.
 
@@ -35,7 +35,7 @@ The specific obligation set is in Article 50 of Regulation (EU) 2024/1689. The f
 - **O3. Deep-fake disclosure.** Deployers of AI systems that generate or manipulate image, audio, or video content constituting a "deep fake" must disclose that the content has been artificially generated or manipulated, subject to the Act's conditions (including cases where the use is manifestly artistic or editorial, in which case the disclosure may be adapted as the Act specifies).
 - **O4. Emotion-recognition / biometric-categorisation disclosure.** Deployers of emotion recognition systems or biometric categorisation systems must inform the natural persons exposed to the system of its operation, within the Act's scope.
 
-Article 50 also sets cross-cutting requirements on *how* the information must be provided to affected natural persons: at the latest at the time of the first interaction / exposure, in a clear and distinguishable manner, accessible to persons with disabilities, and complying with relevant accessibility standards. <!-- needs-research: exact wording of Article 50's accessibility and timing clauses should be cross-referenced against the final consolidated text of Regulation (EU) 2024/1689 before publishing legal copy. -->
+Article 50(5) sets cross-cutting requirements on *how* the information must be provided to affected natural persons: it "shall be provided to the natural persons concerned in a clear and distinguishable manner at the latest at the time of the first interaction or exposure" and "shall conform to the applicable accessibility requirements."
 
 ### 2.2 C2PA at a glance
 
@@ -65,7 +65,7 @@ The stack has five components, which map to the four Article 50 obligations and 
 - **Content**: a plain-language statement that identifies the system as an AI system and names the capabilities in scope. Example: "Harbor is an AI assistant. It reads your Gmail inbox and uses a machine-learning model to label and summarise mail and to draft replies for you."
 - **Timing**: at or before the first interaction, per Article 50's "at the latest at the time of the first interaction" requirement.
 - **Form**: a distinguishable surface (modal, in-session banner, onboarding step). Not buried in legal copy; not combined with marketing copy such that the AI-system identification is obscured.
-- **Accessibility**: structured so assistive technologies can present it to users with disabilities (Article 50 requires accessibility conformity). WCAG 2.2 Level AA is the practical reference. <!-- needs-research: Article 50's reference to accessibility standards — the relevant European Accessibility Act / EN 301 549 alignment should be confirmed per deployment jurisdiction. -->
+- **Accessibility**: structured so assistive technologies can present it to users with disabilities. Article 50(5) requires the information to "conform to the applicable accessibility requirements"; the Act does not itself name a specific standard, so the practical reference must be chosen per deployment jurisdiction (WCAG 2.2 Level AA is a widely-used baseline for web surfaces).
 - **Recurrence**: the disclosure does not need to repeat every session, but must not be hidden after dismissal in a way that users cannot re-surface it from the help / about panel.
 - **Exemptions**: where it is obvious from the context that an AI is involved (e.g., a product named "AI Writer" by a deployer who has already disclosed), teams may rely on contextual obviousness consistent with the Act. Where ambiguity exists, disclose.
 - **Scope of claim**: the disclosure covers AI *interaction*; it does not substitute for D2 (per-output content label) or D4 (provenance). A user told once at onboarding "Harbor uses AI" is not thereby informed that *this specific email is AI-generated*.
@@ -116,7 +116,7 @@ The Harbor MVP exposes an AI interaction (classification, summarisation, reply d
 
 - **D1 First-interaction disclosure (onboarding step)**: "Harbor is an AI assistant. It reads your Gmail inbox, labels mail, summarises a daily digest, and drafts replies for your review. You are interacting with an AI system. Accessibility settings and language preferences can be set in Settings → About Harbor. [Learn more.]"
 - **D2 In-output content label**: every drafted reply preview shows a small persistent "Drafted by Harbor (AI)" label above the preview. The label persists through editing, so an edited draft is still labeled until the user types the send action; if the user sends the message, the outgoing email does **not** include a "Drafted by Harbor" footer in the recipient-facing body (that is a product-policy choice) — but the header `X-Harbor-Drafted: true` is set so downstream systems and the user's own records can tell.
-- **D3 Machine-readable mark**: the drafted text when exported as a standalone artifact (saved to a file, copied as rich text) carries a C2PA manifest where the asset type permits. For the in-email case, machine-readable marking is delivered via a documented header convention and complemented by the EU-required marking format (per Article 50's synthetic-text marking obligation — the specific technical standard for text marking is still consolidating; the design makes the plumbing swappable). <!-- needs-research: As of the Act's final text, the Commission is expected to publish or reference technical standards and / or facilitate harmonized standards for machine-readable marking of synthetic text; teams should track the EU AI Office and the European standards organisations (CEN/CENELEC) outputs. -->
+- **D3 Machine-readable mark**: the drafted text when exported as a standalone artifact (saved to a file, copied as rich text) carries a C2PA manifest where the asset type permits. For the in-email case, machine-readable marking is delivered via a documented header convention and complemented by the EU-required marking format (per Article 50(2)). Article 50(7) directs the Commission to facilitate codes of practice to implement the marking obligations and to adopt an implementing act of common rules if a code is inadequate; the Commission's Code of Practice on Transparency of AI-generated content was assessed as adequate in July 2026, so teams should align marking implementations with it and track subsequent implementing acts. The design makes the plumbing swappable to accommodate that evolution.
 - **D4 Provenance panel**: clicking "Drafted by Harbor" opens a side panel with model name (operator-labeled; the underlying LLM identity is surfaced at a resolution appropriate for enterprise users), generation time, the prompt / inputs summary (thread + prior reply history), and a link to Harbor's system card.
 - **D5 Emotion-recognition / biometric categorisation**: not applicable; documented.
 
@@ -242,7 +242,7 @@ Scored 0 / 1 / 2. Starred (★) must-pass.
 ### Accessibility guidance
 
 - **WCAG 2.2** — W3C Web Content Accessibility Guidelines; practical reference for the accessibility requirements that Article 50 obliges providers / deployers to meet. <https://www.w3.org/WAI/standards-guidelines/wcag/>
-- <!-- needs-research: Article 50's accessibility-standards reference and its interaction with the European Accessibility Act / EN 301 549 should be confirmed per deployment jurisdiction. -->
+- Article 50(5) requires conformity with "the applicable accessibility requirements" without naming a specific standard; the operative accessibility instrument therefore depends on deployment jurisdiction and sector and should be confirmed with counsel.
 
 ### Local exercise context (practitioner, not official standard)
 
