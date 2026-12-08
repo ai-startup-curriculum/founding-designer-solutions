@@ -183,9 +183,7 @@ export function registerTransforms(StyleDictionary) {
 }
 ```
 
-Trade-off: `byPath` is a quick shape-and-nest helper. A more thorough implementation handles DTCG composite types (`typography`, `shadow`) explicitly — see Style Dictionary v4 parsers documentation for the current composite-token output shape, since the exact serialized form continues to evolve.
-
-<!-- needs-research: exact Tailwind preset output for DTCG composite `typography` tokens under Style Dictionary v4 — the `typography` composite does not map 1:1 to Tailwind's `fontSize` array shape, so a project adopting composites may need a bespoke format that splits `typography.body.md` into {fontSize, lineHeight, fontWeight} tuples. -->
+Trade-off: `byPath` is a quick shape-and-nest helper. A more thorough implementation handles DTCG composite types (`typography`, `shadow`) explicitly — see Style Dictionary v4 parsers documentation for the current composite-token output shape, since the exact serialized form continues to evolve. In particular, a DTCG `typography` token bundles `fontFamily`, `fontSize`, `fontWeight`, `lineHeight`, and `letterSpacing` into one value, whereas Tailwind's `fontSize` theme key expects either a string or a `[size, { lineHeight, fontWeight }]` tuple — so adopting composites typically requires a bespoke format that splits the DTCG object into Tailwind's tuple shape.
 
 ### 2.5 Example outputs
 
