@@ -171,10 +171,8 @@ Scored 0 / 1 / 2 per criterion. Starred (★) criteria must-pass.
 
 ### Regulatory references (named as shape, not as legal advice)
 
-<!-- needs-research: specific EU AI Act Article 50 wording and GDPR Articles 13–15 / 17 citations for exact scope in UI copy; the shape is used here, the legal review is required for any production product. -->
-
-- GDPR Articles 13–15 (information to and access by the data subject) and Article 17 (right to erasure) are the regulatory shapes the Browse, Export, and Delete flows map to for EU-exposed products.
-- EU AI Act Article 50 transparency obligations apply where derived memory affects user-visible decisions; the memory chip on tool-call cards is the designated transparency surface.
+- GDPR Articles 13–15 (information to and access by the data subject) and Article 17 (right to erasure / "right to be forgotten") are the regulatory shapes the Browse, Export, and Delete flows map to for EU-exposed products. <https://gdpr-info.eu/art-13-gdpr/>, <https://gdpr-info.eu/art-15-gdpr/>, <https://gdpr-info.eu/art-17-gdpr/>
+- EU AI Act Article 50 ("Transparency obligations for providers and deployers of certain AI systems") applies where derived memory affects user-visible decisions; the memory chip on tool-call cards is the designated transparency surface. <https://artificialintelligenceact.eu/article/50/>
 
 ### Local exercise context (practitioner, not official standard)
 
