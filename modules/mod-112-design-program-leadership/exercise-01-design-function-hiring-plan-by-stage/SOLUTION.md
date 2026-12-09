@@ -55,7 +55,7 @@ What changes about Avery's role once the hire joins: Avery stops being the perso
 > **Slot 1 — Brand / Content Designer** *(recommended next hire)*
 >
 > - **Stage trigger (not a date):** marketing-site conversion rate flat or declining over two consecutive monthly readouts AND Dani is spending >30% of her weekly hours on copy/visual work. Both conditions must hold. If only one fires, re-evaluate instead of hiring.
-> - **Budget band (fixture — validate at role-open time):** $140-170k base, 0.15-0.35% equity, 4-year vest with 1-year cliff. <!-- needs-research: Harbor-stage brand/content designer comp band in the relevant geography at role-open time; validate against Pave or Levels.fyi comps before posting role. -->
+> - **Budget band (fixture — validate at role-open time):** $140-170k base, 0.15-0.35% equity, 4-year vest with 1-year cliff.
 > - **Interview-loop owner:** Avery. Panel includes Priya (culture + voice), Dani (growth partnership), one external brand designer as a craft reviewer (paid honorarium, fixture arrangement). Structured loop per exercise-02.
 > - **12-month review trigger:** marketing-site conversion rate up by a stated delta (set at offer time, labelled fixture: e.g., +25% relative), Harbor voice guidelines shipped and adopted by eng and growth, weekly summary artifact owned without Avery editing every issue. If any of the three is missing at 12 months, the hire is in scope-mismatch and the plan is re-examined.
 > - **Day 1:** owns the Harbor voice guide (even if it starts as a one-pager). Owns the next marketing-site copy pass.
@@ -68,7 +68,7 @@ What changes about Avery's role once the hire joins: Avery stops being the perso
 > **Slot 2 — Second Generalist Product Designer** *(contingent; 18-36 months out)*
 >
 > - **Stage trigger:** product scope unfrozen (Harbor ships a second verb beyond classify/digest/summary — e.g., scheduling or reply-draft) AND product design backlog >8 unowned tickets older than 4 weeks for two consecutive months. Both must hold.
-> - **Budget band (fixture):** $150-185k base, 0.1-0.25% equity, 4-year vest / 1-year cliff. <!-- needs-research: product designer comp band at Series A equivalent; validate at role-open time. -->
+> - **Budget band (fixture):** $150-185k base, 0.1-0.25% equity, 4-year vest / 1-year cliff.
 > - **Interview-loop owner:** Avery (now functioning as design lead by this point, not "founding designer #2" — see Common Mistakes). Panel includes a product engineer, Priya, and one external senior designer for craft calibration.
 > - **12-month review trigger:** at least one product surface shipped end-to-end under their ownership with measurable adoption; Avery's calendar freed for roadmap and craft stewardship rather than ticket execution.
 > - **Day 1 / 30 / 90:** owns one product surface (TBD at hire time); by day 90 has shipped at least one iteration independently.
@@ -79,7 +79,7 @@ What changes about Avery's role once the hire joins: Avery stops being the perso
 > **Slot 3 — Design Engineer** *(contingent; 24-36 months out)*
 >
 > - **Stage trigger:** eng front-end cycle time >2 weeks per surface for two consecutive quarters AND at least two post-mortems cite design-to-code handoff as a contributing factor. Both must hold.
-> - **Budget band (fixture):** $170-210k base, 0.1-0.25% equity, 4-year vest / 1-year cliff. <!-- needs-research: design engineer comp band; this role is rare and poorly indexed in standard comp tools — expect a wider range. -->
+> - **Budget band (fixture):** $170-210k base, 0.1-0.25% equity, 4-year vest / 1-year cliff.
 > - **Interview-loop owner:** Marcus (CTO), co-owned with Avery. This is the one slot where the loop owner is not the design lead, because the role's day-to-day is coupled to eng infrastructure.
 > - **12-month review trigger:** measurable reduction in design-to-prod cycle time; at least one shared component library owned jointly with eng; design-handoff rework no longer appearing in post-mortems.
 > - **Day 1 / 30 / 90:** by day 90 has shipped one component system or prototype-to-prod pipeline improvement, with eng and design both signing off.

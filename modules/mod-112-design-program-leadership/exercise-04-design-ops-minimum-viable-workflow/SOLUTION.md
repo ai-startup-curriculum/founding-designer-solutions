@@ -68,7 +68,7 @@ Three files at the team level. Not four. Not seven. Three.
 
 Every shipped frame gets a Figma tag `Shipped — [commit short SHA]` placed on the frame as a text label and recorded in the Linear ticket. The tag is the single source of truth when engineering asks "what did we actually agree to ship?" six weeks later. If a frame ships without the tag, the hand-off is incomplete and the ticket cannot close.
 
-<!-- needs-research: confirm Figma's current branching tier eligibility for Harbor's plan before making branches load-bearing in the workflow -->
+Note: Figma branching requires the Organization or Enterprise plan; it is not available on Professional. If Harbor is on Professional, the "named branch of Explorations" above must be replaced with a separate Explorations file shared to the contractor, since branches are gated by tier. See https://help.figma.com/hc/en-us/articles/360040328273-Figma-plans-and-features .
 
 ### 2.2 Pass 2 — Intake path
 

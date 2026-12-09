@@ -127,7 +127,7 @@ Defence: for a brand/content designer, the signal we need is *thinking under a c
 | Makes a call and defends it                         | Picks an angle (e.g. "lead with what Harbor doesn't do") and holds it under gentle pushback.                  |
 | Treats model-scope commitment as a design constraint | Carries the "never sends on your behalf" promise from mod-110 into the page as a first-class message, not a disclaimer at the bottom. |
 
-**Compensation policy.** Live exercises are unpaid — they are short, interactive, and the candidate leaves with their artefact. Take-homes longer than 2 hours are paid at **$150-200 flat for a 4-hour exercise** <!-- needs-research: confirm compensation range at role-open time against local market comparables; rate is fixture --> and the candidate retains rights to anything they produce. Payment is sent whether or not they advance.
+**Compensation policy.** Live exercises are unpaid — they are short, interactive, and the candidate leaves with their artefact. Take-homes longer than 2 hours are paid at **$150-200 flat for a 4-hour exercise** (fixture — validate against local market comparables at role-open time) and the candidate retains rights to anything they produce. Payment is sent whether or not they advance.
 
 ### 2.5 Pass 5 — Cross-functional panel
 
@@ -239,7 +239,7 @@ The post that goes to referral channels, hiring boards, and the design-community
 >
 > We publish our rubrics in advance; you'll see them before each stage. We rate before we debrief. If we say no, we'll tell you why in writing.
 >
-> **Compensation.** $140k-$175k base, 0.4-0.8% equity, standard founding-team benefits. Range is real; we'll place you in it based on scope and experience, not negotiation stamina. <!-- needs-research: confirm compensation range at role-open time against local market comparables; rate is fixture -->
+> **Compensation.** $140k-$175k base, 0.4-0.8% equity, standard founding-team benefits (fixture — validate against local market comparables at role-open time). Range is real; we'll place you in it based on scope and experience, not negotiation stamina.
 >
 > **Apply.** [link]
 
