@@ -122,8 +122,9 @@ the model's first visible decision.
     seconds." (Progress indicator, not a spinner; WCAG 2.1 `2.2.2 Pause,
     Stop, Hide`.)
   - **Empty** — not applicable (OAuth is a binary).
-  - **Error** — Google returned an error: specific message + retry CTA
-    + "contact the founder" fallback. No catch-all "Something went wrong."
+  - **Error** — Google returned an error: specific message plus retry
+    CTA plus "contact the founder" fallback. No catch-all "Something
+    went wrong."
   - **Permission-denied** — user denied scope on Google's consent screen:
     restate what each requested scope is for, offer "Try again" and "Use
     a different account."
