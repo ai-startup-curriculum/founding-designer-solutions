@@ -143,12 +143,17 @@ Length guidance (not spec-mandated; platform-dependent):
 - **`<title>`:** aim for ≤ 60 characters (search result snippets
   commonly truncate past this). Keep product name at the end:
   *"Primary subject — Brand."*
-- **`<meta name="description">`:** aim for ≤ 155 characters. Over
-  this and search engines may truncate mid-word. The baseline
-  does *not* use keyword stuffing; the description is a sentence
-  a human would read. <!-- needs-research: re-verify current
-  Google snippet length guidance at time of adoption; the
-  advertised cap has shifted historically. -->
+- **`<meta name="description">`:** Google's own documentation
+  states there is no fixed character limit — snippets are
+  "truncated in Google Search results as needed, typically to
+  fit the device width"
+  (<https://developers.google.com/search/docs/appearance/snippet>),
+  so any specific cap is practitioner heuristic rather than a
+  spec. Aim for roughly ≤ 155 characters as a safe floor across
+  common desktop widths; over this the snippet may truncate
+  mid-sentence on narrower viewports. The baseline does *not*
+  use keyword stuffing; the description is a sentence a human
+  would read.
 
 ### 2.2 Pass 2 — Open Graph and Twitter Card markup
 
@@ -238,10 +243,11 @@ Image specification:
   spec (<https://ogp.me>) recommends and the dimension most
   consumers crop around. Below 600 × 315 may render as a small
   square thumbnail.
-- **Format:** PNG or JPEG. Avoid WebP for OG images —
-  compatibility with older consumers is still imperfect.
-  <!-- needs-research: verify current WebP compatibility across
-  Slack, LinkedIn, iMessage, Discord at time of adoption. -->
+- **Format:** PNG or JPEG. WebP support among OG consumers has
+  broadened but is still uneven across older desktop clients
+  (Slack, Discord). PNG or JPEG remain the lowest-risk formats
+  for universal rendering; re-check per-platform behaviour at
+  adoption if you have a specific reason to prefer WebP.
 - **File size:** aim < 300 KB. Some platforms silently drop
   larger images.
 - **Alt text:** `og:image:alt` is required for accessibility.
@@ -301,10 +307,14 @@ Notes:
   (<https://developers.google.com/search/docs/appearance/structured-data/review-snippet>).
 - `offers.price` is "0" with a `description` because the
   exercise's reference pricing is a 14-day trial; replace with
-  real pricing from the pricing page once set.
-  <!-- needs-research: verify current Google structured-data
-  requirements for SoftwareApplication; specifically, whether
-  `offers` is required and which Offer fields are mandatory. -->
+  real pricing from the pricing page once set. Google's
+  SoftwareApplication docs
+  (<https://developers.google.com/search/docs/appearance/structured-data/software-app>)
+  list `name`, `offers.price`, and one of `aggregateRating` or
+  `review` as required for rich-result eligibility; the baseline
+  above deliberately omits `aggregateRating` until real reviews
+  exist, which keeps the markup valid but forgoes the rich
+  result.
 
 **Article (changelog entry or blog post):**
 
@@ -376,11 +386,13 @@ Notes:
 </script>
 ```
 
-<!-- needs-research: Google deprecated rich-result eligibility for
-     some HowTo schemas in 2023; re-verify whether HowTo rich
-     results are still eligible for the applicable surfaces at
-     time of adoption. The schema remains valid and worth
-     publishing even if rich-result eligibility is limited. -->
+Note: Google deprecated HowTo rich results — removed from mobile
+in August 2023 and from desktop in September 2023
+(<https://developers.google.com/search/blog/2023/08/howto-faq-changes>),
+so Google Search no longer renders a HowTo rich result on any
+surface. The schema remains valid schema.org markup, is not
+penalised, and may still inform non-Google consumers; publish it
+for the machine-readability value, not the rich-result value.
 
 **BreadcrumbList (docs and changelog):**
 
@@ -493,12 +505,17 @@ Disallow: /api/
 Sitemap: https://harbor.example/sitemap.xml
 ```
 
-<!-- needs-research: AI-crawler identifier strings and their
-     distinction between training and retrieval evolve quickly.
-     Re-verify from each vendor's docs (OpenAI, Anthropic,
-     Google, Perplexity, Common Crawl) at time of adoption. The
-     exercise's point is that the team has an explicit stance,
-     not that these particular identifiers are canonical. -->
+Note: at 2026-12-09 the identifier tokens above are the ones
+each vendor publishes in its own documentation — `GPTBot` and
+`OAI-SearchBot` (OpenAI), `ClaudeBot` (Anthropic),
+`Google-Extended` (a Google-published token that controls use of
+content for Gemini training and grounding), `PerplexityBot`
+(Perplexity), and `CCBot` (Common Crawl). Vendors continue to
+add and rename crawlers (for example, search-specific bots
+distinct from training bots), so the list must be re-checked at
+adoption against each vendor's current docs. The exercise's
+point is that the team has an explicit stance, not that these
+particular identifiers are canonical forever.
 
 ### 2.5 Pass 5 — Preview copy rules
 
@@ -555,11 +572,14 @@ A reviewer can validate the SEO + OG baseline in ~20 minutes:
    at least three OG consumers: Slack, LinkedIn (post preview),
    iMessage. Compare the rendered card to the intended card.
    Discrepancies are the common failure mode.
-5. **Twitter Card validation.** Use the Twitter Card validator
-   (<https://cards-dev.twitter.com/validator>) — behavior has
-   changed since the X acquisition; the exact URL and UI may
-   have moved. <!-- needs-research: re-verify Twitter/X card
-   validator URL and current card-type support. -->
+5. **Twitter Card validation.** The former official validator at
+   `cards-dev.twitter.com/validator` has been non-functional
+   since mid-2022 (preview feature removed, URL now redirects to
+   X sign-in), and X has not shipped an official replacement.
+   The only first-party preview is the X post composer itself;
+   paste the URL into a draft post and inspect the rendered
+   card. For scripted CI checks, fall back to validating the
+   `twitter:*` and `og:*` tags directly against the markup.
 6. **Length checks.** Grep the site for `<title>`, `name="description"`,
    `property="og:description"`, `name="twitter:description"` and
    count characters. Flag anything above the thresholds in
@@ -733,15 +753,23 @@ on a starred criterion is a failing submission regardless of total.
 - **Google Search Central — Search Essentials and Structured
   Data documentation.** Non-normative; subject to change.
   <https://developers.google.com/search/docs>
-  <!-- needs-research: specific rich-result eligibility for
-  SoftwareApplication, HowTo, Article, BreadcrumbList at time
-  of adoption. -->
+  At 2026-12-09: `SoftwareApplication`, `Article`, and
+  `BreadcrumbList` remain documented rich-result types in
+  Google's structured-data gallery; `HowTo` rich results were
+  deprecated across mobile and desktop in August–September 2023
+  (<https://developers.google.com/search/blog/2023/08/howto-faq-changes>).
+  Re-check specific eligibility per type before relying on a
+  particular rich-result appearance.
 
 - **X (Twitter) developer docs — Cards.** Non-normative; behavior
-  changed after 2022 acquisition and continues to evolve.
-  <!-- needs-research: verify current card validator URL and
-  supported card types; Twitter Card docs have moved several
-  times since 2022. -->
+  changed after 2022 acquisition and continues to evolve. The
+  former official validator at `cards-dev.twitter.com/validator`
+  was deprecated in 2022 and has no official replacement; the
+  four historical card types (`summary`, `summary_large_image`,
+  `player`, `app`) remain the documented set, with
+  `summary_large_image` the one most content pages should use.
+  Re-check the X developer docs at adoption since the URL and
+  tag set have shifted several times since 2022.
 
 - **web.dev — Core Web Vitals and SEO guidance.** Inherited from
   `exercise-01 §2.4`. <https://web.dev/>

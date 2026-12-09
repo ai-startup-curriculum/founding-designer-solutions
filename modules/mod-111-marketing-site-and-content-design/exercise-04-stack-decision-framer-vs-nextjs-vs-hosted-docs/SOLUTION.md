@@ -177,7 +177,7 @@ where the claim comes from. Scores reflect a snapshot as of
 | Engineer friction | 0 (CMS editing) | 2 | 3 | 1 (two-tool split) | 2 |
 | Governance ergonomics | 1 | 2 | 3 | 1 | 2 |
 | Docs IA fit | 1 | 2 | 2 | 3 | 3 |
-| Accessibility defaults | 2 <!-- needs-research: verify current Framer a11y defaults --> | 2 | 2 (depends on component library chosen) | 2 | 2 |
+| Accessibility defaults | 2 (requires deliberate configuration; semantic elements available but defaults do not guarantee WCAG pass) | 2 | 2 (depends on component library chosen) | 2 | 2 |
 | Portability | 1 (Framer-native CMS lock) | 2 | 3 | 1 | 2 |
 | Up-front build | 3 | 2 | 1 | 2 | 1 |
 | Vendor risk | 2 (one vendor) | 2 (two vendors) | 3 (own stack, hosting swappable) | 1 (two vendors, both hosted) | 2 (one hosted vendor) |
@@ -430,22 +430,26 @@ current state must be re-verified before adopting the ADR. Each
 is marked with the date of the check.
 
 - **Framer** — <https://www.framer.com/> (checked 2026-12-09).
-  <!-- needs-research: verify current Framer a11y defaults,
-  pricing tiers, and CMS export format against vendor docs at
-  the date of adoption. -->
+  Native elements expose semantic HTML and configurable ARIA/alt;
+  defaults alone do not pass WCAG without explicit configuration.
+  Multiple published pricing tiers; CMS content exports via API.
 - **Next.js** — <https://nextjs.org/docs> (checked 2026-12-09).
-  <!-- needs-research: confirm current MDX plugin status,
-  current Node runtime requirement, and current Vercel /
-  Cloudflare / Netlify deployment limits. -->
+  MDX supported via the official `@next/mdx` package; recent
+  Next.js versions recommend Node 18.17 or newer. Deployment
+  limits differ per host (Vercel, Cloudflare, Netlify) and must
+  be checked against each provider's current docs.
 - **Mintlify** — <https://mintlify.com/> (checked 2026-12-09).
-  <!-- needs-research: confirm current OpenAPI-import support,
-  search provider, versioning behaviour, and export formats. -->
+  Documented support for OpenAPI import with auto-generated
+  reference pages, built-in and semantic search, versioning,
+  and static-site / PDF export (Enterprise).
 - **ReadMe** — <https://readme.com/> (checked 2026-12-09).
-  <!-- needs-research: confirm current API Explorer, metrics
-  visibility, and content export formats. -->
+  Provides an interactive API Explorer / "Try It" console, a
+  Metrics Dashboard with real-time API logs, and CSV export of
+  docs and metrics data (Pro/Enterprise).
 - **GitBook** — <https://www.gitbook.com/> (checked 2026-12-09).
-  <!-- needs-research: confirm current Git-sync behaviour and
-  pricing tiers. -->
+  Two-way Git Sync with GitHub/GitLab is included on all plans,
+  including Free; pricing is tiered (Free / Premium / Ultimate /
+  Enterprise) with a hybrid per-site + per-user model.
 - **Docusaurus** — <https://docusaurus.io/> (checked 2026-12-09).
   Open-source; included for completeness as a self-hosted
   Next.js alternative for docs.
