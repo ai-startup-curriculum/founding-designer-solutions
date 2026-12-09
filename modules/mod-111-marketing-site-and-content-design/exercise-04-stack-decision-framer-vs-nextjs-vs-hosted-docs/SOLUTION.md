@@ -192,13 +192,14 @@ Weighted totals (sum of raw × weight / 100):
 | C1 Framer + hosted docs | 1.85 |
 | C2 Next.js + hosted docs | 2.05 |
 
-Two options sit within 0.05 of each other at the top: **A2 (Framer
-+ Next.js hybrid)** and **B1 (Next.js-all)**. The decision between
-them is a judgement call on *designer friction for marketing
-edits*: if the designer loses 30 minutes per marketing edit under
-Next.js and makes ~4 edits a month, the annual cost is ~24 hours;
-if the governance ergonomics win from B1 saves one capability-floor
-inconsistency incident per year, it is worth more than 24 hours.
+Two options sit within 0.05 of each other at the top:
+**A2 (Framer + Next.js hybrid)** and **B1 (Next.js-all)**. The
+decision between them is a judgement call on *designer friction
+for marketing edits*: if the designer loses 30 minutes per
+marketing edit under Next.js and makes ~4 edits a month, the
+annual cost is ~24 hours; if the governance ergonomics win from B1
+saves one capability-floor inconsistency incident per year, it is
+worth more than 24 hours.
 
 For Harbor specifically — which has a designer who has used Framer
 extensively and engineers who ship model changes weekly — **A2 is
