@@ -371,11 +371,13 @@ Scored 0 / 1 / 2 per criterion. Starred (★) criteria are must-pass.
 ## 5. Common mistakes
 
 1. **Running axe-core and calling it an audit.** Automated scanners
-   catch roughly 30–50% of WCAG failures by design — most criteria are
-   not machine-decidable. Fix: scanners are one input; manual AT
-   walkthroughs produce the rest. (Mentioned here as a procedural fact
-   from `exercise-03` triage context, not as a published metric.)
-   <!-- needs-research: cite an authoritative study if the 30–50% figure is challenged -->
+   catch only a fraction of WCAG failures by design — most criteria are
+   not machine-decidable. Deque's 2021 *Automated Accessibility
+   Coverage Report* measured axe-core at 57% of issues by volume on a
+   corpus of ~2,000 audits
+   (<https://www.deque.com/automated-accessibility-coverage-report/>);
+   per-criterion coverage is lower. Fix: scanners are one input; manual
+   AT walkthroughs produce the rest.
 2. **Auditing without a scoped journey.** "The whole product" is an
    infinite audit. Fix: pick a journey, number its screens, re-audit
    per-release instead.
@@ -463,7 +465,7 @@ Scored 0 / 1 / 2 per criterion. Starred (★) criteria are must-pass.
 - The *Harbor* scenario, screens S1–S5, auditor timelines, and finding
   counts are hypothetical fixtures continuous with `mod-103` and `mod-106`.
   They are not claims about a real product.
-- The "automated scanners catch 30–50%" range is a widely-cited
-  practitioner estimate and marked `<!-- needs-research -->` above; do
-  not quote it in external-facing audits without citing a specific
-  study.
+- Automated-coverage figures vary by methodology — cite the specific
+  study (Deque's 2021 *Automated Accessibility Coverage Report* at
+  57% by volume, or older per-criterion rule-of-thumb at 20–30%) in
+  external-facing audits rather than quoting a loose range.

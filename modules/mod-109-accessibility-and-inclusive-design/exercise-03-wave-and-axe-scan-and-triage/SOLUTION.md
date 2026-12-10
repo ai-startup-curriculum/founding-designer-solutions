@@ -22,10 +22,12 @@ They are extremely good at catching missing `alt`, empty labels, bad
 heading orders, insufficient contrast, and duplicate landmark roles.
 They cannot judge whether an `alt` is *appropriate*, whether a reading
 order *makes sense*, or whether a keyboard focus trap *is intentional*.
-By industry rule of thumb, automated tooling detects roughly 30–50% of
-WCAG failures by number, and <!-- needs-research: cite a specific
-published study if a stakeholder challenges the "30–50%" figure --> the
-remaining failures require manual AT walkthrough (`exercise-04`).
+Deque's 2021 *Automated Accessibility Coverage Report*
+(<https://www.deque.com/automated-accessibility-coverage-report/>)
+measured axe-core at 57% of issues by volume across ~2,000 audits; the
+long-standing practitioner rule-of-thumb for per-criterion coverage is
+lower (often quoted as 20–30%). Either way, the remaining failures
+require manual AT walkthrough (`exercise-04`).
 
 The deliverable for this exercise has four parts:
 
@@ -186,11 +188,10 @@ Harmonised scale:
 
 **Dismissals (with rationale and review date):**
 
-- `landmark-no-duplicate-banner` disabled for Storybook-only pages:
-  the test harness renders two `<header>` elements as iframe scaffolding.
-  Review 2026-02-01. <!-- needs-research: verify the Storybook harness
-  behaviour against current Storybook versions before documenting as
-  a permanent dismissal -->
+- `landmark-no-duplicate-banner` disabled for Storybook-only pages
+  where the preview iframe host and the rendered component each expose
+  a `<header>`. Scope the dismissal to Storybook URLs, not production;
+  re-check after any Storybook major upgrade. Review 2026-02-01.
 
 ### 2.4 CI wiring
 
@@ -395,7 +396,10 @@ pass, 14–17 revise, ≤ 13 rework.
   audit.
 - "T-NNN" IDs and the four-tier severity scale (S1–S4) are
   practitioner conventions, not WCAG terminology.
-- The "~30–50% of WCAG failures detected by automation" figure is a
-  widely-cited practitioner estimate and marked `<!-- needs-research
-  -->` above; do not quote it externally without citing a specific
-  published study.
+- The "coverage of automated scanners" figure varies by methodology.
+  Deque's 2021 *Automated Accessibility Coverage Report* reports 57%
+  of issues by volume for axe-core
+  (<https://www.deque.com/automated-accessibility-coverage-report/>);
+  the older practitioner rule-of-thumb for per-criterion coverage is
+  commonly quoted as 20–30%. Cite the specific figure and methodology
+  when quoting externally.

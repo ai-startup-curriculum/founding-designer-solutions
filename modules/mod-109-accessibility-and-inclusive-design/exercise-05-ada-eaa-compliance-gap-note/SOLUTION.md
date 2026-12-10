@@ -102,13 +102,15 @@ regulatory claim is made" belongs on every version of the note.
 | **Accessible Canada Act (ACA)** | Federally regulated entities in Canada | Standards being developed via Accessibility Standards Canada; WCAG 2.1 AA is a widely-used reference | **Low — not a federally regulated entity** |
 
 **Standards Harbor is targeting as its working floor:** **WCAG 2.2
-Level AA**, which is a superset of WCAG 2.1 AA (what EN 301 549 and
-Section 508 Refresh currently cite). Meeting 2.2 AA puts the product
-ahead of the standards actually incorporated today and prepares for
-the next revision of EN 301 549. <!-- needs-research: confirm the
-current cited version of WCAG inside EN 301 549 — as of the exercise
-date it is 2.1 AA; a 2.2 update may be in progress. Verify against the
-latest ETSI publication before any external claim. -->
+Level AA**, which is a superset of WCAG 2.1 AA. The EN 301 549 version
+currently cited in the Official Journal of the EU is v3.2.1, which
+incorporates WCAG 2.1 AA; ETSI published EN 301 549 v4.1.1 on 2
+September 2026 which aligns to WCAG 2.2 AA, with citation in the
+Official Journal expected to follow (see
+<https://www.etsi.org/deliver/etsi_en/301500_301599/301549/>).
+Section 508 Refresh still incorporates WCAG 2.0 AA by reference.
+Meeting 2.2 AA puts the product ahead of the standards legally
+incorporated today and aligns with the next EN 301 549 citation.
 
 ### 2.3 Current posture
 
@@ -388,6 +390,5 @@ Scored 0 / 1 / 2 per criterion. Starred (★) criteria are must-pass.
 - The *Harbor* business triggers, customer types, and timeline are
   hypothetical fixtures continuous with `mod-103`, `mod-106`.
 - Any claim about specific enforcement outcomes, settlement counts,
-  or current EN 301 549 WCAG version has been marked
-  `<!-- needs-research -->` above or should be re-verified against
-  the primary source before external use.
+  or current EN 301 549 WCAG version should be re-verified against
+  the primary source (ETSI, EUR-Lex, DOJ) before external use.

@@ -61,7 +61,7 @@ protocol run.
 
 | AT | Browser | OS | Voice | Speech rate | Verbosity | Why |
 |---|---|---|---|---|---|---|
-| **NVDA 2024.X** | Firefox latest | Windows 11 | eSpeak NG default | ~ 250 wpm | "Some" (NVDA punctuation) | Majority of SR users on Windows per published community surveys <!-- needs-research: cite the specific WebAIM Screen Reader User Survey edition before quoting market share figures --> |
+| **NVDA 2024.X** | Firefox latest | Windows 11 | eSpeak NG default | ~ 250 wpm | "Some" (NVDA punctuation) | Windows screen readers dominate desktop SR use per the [WebAIM Screen Reader User Survey #10](https://webaim.org/projects/screenreadersurvey10/) (JAWS 40.5% / NVDA 37.7% as primary SR) |
 | **VoiceOver** | Safari latest | macOS 15.X | Samantha (US English) | default | Default | macOS-native pairing; parity check |
 | **VoiceOver** | Safari | iOS 18 | Samantha | default | Default | Mobile reality; gestures differ from desktop |
 
@@ -416,6 +416,6 @@ pass, 14–17 revise, ≤ 13 rework.
   scale are founding-stage practitioner conventions reused across
   `exercise-01`, `exercise-03`, and this exercise.
 - The *Harbor* transcripts and timings are hypothetical fixtures.
-- Any claims about SR market share, user populations, or WebAIM
-  survey data are marked `<!-- needs-research -->` above; do not
-  quote externally without citing the current survey edition.
+- Figures cited above come from [WebAIM Screen Reader User Survey #10](https://webaim.org/projects/screenreadersurvey10/);
+  re-check against the current survey edition before quoting
+  externally.
