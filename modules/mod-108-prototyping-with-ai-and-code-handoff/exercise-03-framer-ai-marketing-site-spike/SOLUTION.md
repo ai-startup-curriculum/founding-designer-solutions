@@ -322,7 +322,7 @@ pass, 12–15 revise, ≤ 11 rework.
   Framer's AI capabilities are practitioner tools; this exercise
   treats them as such.
 - **Framer CMS** — the stub pattern used for feature tiles and FAQ.
-  <https://www.framer.com/academy/lessons/cms>.
+  <http://web.archive.org/web/20250915060553/https://www.framer.com/academy/lessons/cms>.
 
 ### Official standards referenced in the spike
 
