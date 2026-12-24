@@ -556,7 +556,7 @@ Twitter title/description must pass these checks:
 A reviewer can validate the SEO + OG baseline in ~20 minutes:
 
 1. **HTML validation.** Run every page through the W3C Markup
-   Validation Service (<https://validator.w3.org/>). Zero errors
+   Validation Service (<https://status.w3.org/incidents/rldclvrkyfxb>). Zero errors
    is the floor; warnings are triaged.
 2. **Structured data validation.** Run every page through the
    schema.org validator (<https://validator.schema.org/>) and the
