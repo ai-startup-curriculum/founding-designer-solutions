@@ -2,7 +2,7 @@
 
 AI Startup Curriculum · Level 30 · [learning](https://github.com/ai-startup-curriculum/founding-designer-learning) · [solutions](https://github.com/ai-startup-curriculum/founding-designer-solutions)
 
-_Generated 2026-12-20 by `aicg org completeness`._
+_Generated 2026-12-27 by `aicg org completeness`._
 
 **Overall: 100%**
 
@@ -16,17 +16,17 @@ _Generated 2026-12-20 by `aicg org completeness`._
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
 | `mod-101-founding-designer-position-and-ai-startup-operating-cadence` | ✅ Complete | 22,913 | 5 | 4 | — | 4/4 |
-| `mod-102-discovery-and-small-n-research` | ✅ Complete | 34,049 | 6 | 5 | — | 5/5 |
+| `mod-102-discovery-and-small-n-research` | ✅ Complete | 34,602 | 6 | 5 | — | 5/5 |
 | `mod-103-zero-to-one-product-design` | ✅ Complete | 37,351 | 7 | 5 | — | 5/5 |
 | `mod-104-ai-specific-ux-patterns` | ✅ Complete | 39,264 | 6 | 6 | — | 6/6 |
 | `mod-105-agent-interaction-and-tool-calling-ux` | ✅ Complete | 45,218 | 6 | 6 | — | 6/6 |
-| `mod-106-founding-stage-brand-identity` | ✅ Complete | 42,434 | 6 | 6 | — | 6/6 |
-| `mod-107-design-system-and-tokens-at-small-team-scale` | ✅ Complete | 46,907 | 7 | 6 | — | 6/6 |
-| `mod-108-prototyping-with-ai-and-code-handoff` | ✅ Complete | 49,675 | 7 | 6 | — | 6/6 |
-| `mod-109-accessibility-and-inclusive-design` | ✅ Complete | 47,705 | 7 | 6 | — | 6/6 |
-| `mod-110-pricing-onboarding-and-activation-design` | ✅ Complete | 44,018 | 6 | 5 | — | 5/5 |
-| `mod-111-marketing-site-and-content-design` | ✅ Complete | 46,765 | 6 | 5 | — | 5/5 |
-| `mod-112-design-program-leadership` | ✅ Complete | 70,191 | 6 | 6 | — | 6/6 |
+| `mod-106-founding-stage-brand-identity` | ✅ Complete | 42,196 | 6 | 6 | — | 6/6 |
+| `mod-107-design-system-and-tokens-at-small-team-scale` | ✅ Complete | 46,729 | 7 | 6 | — | 6/6 |
+| `mod-108-prototyping-with-ai-and-code-handoff` | ✅ Complete | 49,448 | 7 | 6 | — | 6/6 |
+| `mod-109-accessibility-and-inclusive-design` | ✅ Complete | 47,384 | 7 | 6 | — | 6/6 |
+| `mod-110-pricing-onboarding-and-activation-design` | ✅ Complete | 43,961 | 6 | 5 | — | 5/5 |
+| `mod-111-marketing-site-and-content-design` | ✅ Complete | 46,598 | 6 | 5 | — | 5/5 |
+| `mod-112-design-program-leadership` | ✅ Complete | 70,393 | 6 | 6 | — | 6/6 |
 
 ## How this is calculated
 
