@@ -325,7 +325,7 @@ pass, 12–15 revise, ≤ 11 rework.
   <https://help.figma.com/hc/en-us/sections/15118257153175>.
 - **Figma Variables** — the Figma primitive used to carry W3C
   design-token values into Dev Mode.
-  <https://help.figma.com/hc/en-us/articles/15339657135383>.
+  <https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma>.
 - **Figma Code Connect** — the Figma feature for linking component
   instances to source components.
   <https://www.figma.com/developers/code-connect>.
